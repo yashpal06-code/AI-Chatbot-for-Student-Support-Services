@@ -1,57 +1,104 @@
-# AI Chatbot for Student Support Services
+\# 🎓 CampusMate AI – Your Smart College Assistant
 
-### CampusMate AI 🎓
 
-An intelligent college assistant chatbot developed using Python, Machine Learning and Streamlit.
 
-## Project Overview
-CampusMate AI helps students get quick information about common college-related queries through an interactive AI-powered chatbot.
+CampusMate AI is a smart college assistant chatbot developed using Python, Machine Learning and Streamlit.
 
-## Features
-- Attendance-related queries
-- Examination information
-- Fee-related queries
-- College timetable information
-- Faculty information
-- Library support
-- Placement and internship information
-- Holiday and event information
-- ML-based question classification
-- AI confidence score
 
-## Technologies Used
-- Python
-- Machine Learning
-- Scikit-learn
-- TF-IDF Vectorization
-- Logistic Regression
-- Pandas
-- Streamlit
 
-## Project Files
-- app.py - Main chatbot application
-- train_model.py - Model training
-- college_faq.csv - FAQ dataset
-- model.pkl - Trained ML model
-- vectorizer.pkl - Text vectorizer
-- requirements.txt - Dependencies
+\## 🚀 Features
 
-## How to Run
+\- AI-powered college FAQ chatbot
 
-Install dependencies:
+\- Machine Learning using Logistic Regression
 
-pip install -r requirements.txt
+\- TF-IDF text vectorization
 
-Train the model:
+\- Attendance-related queries
 
-python train_model.py
+\- Examination information
 
-Run the application:
+\- Fee-related queries
 
-streamlit run app.py
+\- Library information
 
-## Project Objective
-To provide students with an easy and interactive way to access college support information using Machine Learning.
+\- Placement and internship queries
 
-## Developed As
-IBM Internship Project
+\- AI prediction confidence score
+
+\- Interactive web interface
+
+
+
+\## 🛠️ Technologies Used
+
+\- Python
+
+\- Streamlit
+
+\- Pandas
+
+\- Scikit-learn
+
+\- Machine Learning
+
+\- TF-IDF
+
+
+
+\## 📂 Project Files
+
+\- app.py – Main Streamlit application
+
+\- train\_model.py – Machine Learning training code
+
+\- college\_faq.csv – Custom FAQ dataset
+
+\- model.pkl – Trained ML model
+
+\- vectorizer.pkl – Saved text vectorizer
+
+\- requirements.txt – Project dependencies
+
+
+
+\## ▶️ How to Run
+
+
+
+1\. Clone the repository.
+
+2\. Install dependencies:
+
+
+
+&#x20;  pip install -r requirements.txt
+
+
+
+3\. Train the model:
+
+
+
+&#x20;  python train\_model.py
+
+
+
+4\. Start the application:
+
+
+
+&#x20;  streamlit run app.py
+
+
+
+\## 🎯 Project Objective
+
+To provide students with quick access to common college-related information through a Machine Learning-powered chatbot.
+
+
+
+\## 👨‍💻 Developed By
+
+CampusMate AI Project – IBM Internship
+
