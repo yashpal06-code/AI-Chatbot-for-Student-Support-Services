@@ -1,104 +1,112 @@
-\# 🎓 CampusMate AI – Your Smart College Assistant
+🎓 CampusMate AI
 
+AI Chatbot for Student Support Services
 
+CampusMate AI is a smart college support platform designed to simplify student services through an interactive web application. It helps students access attendance records, college notices, academic information and student support services in one place.
 
-CampusMate AI is a smart college assistant chatbot developed using Python, Machine Learning and Streamlit.
+The platform includes a Machine Learning-based chatbot that classifies student questions and provides relevant responses.
 
+🚀 Features
 
+👨‍🎓 Student Portal
 
-\## 🚀 Features
+* Student Registration and Login
+* Personal Student Dashboard
+* Student Profile Management
+* Attendance Tracking
+* Subject-wise Attendance Analytics
+* College Notice Board
+* AI Student Support Chatbot
 
-\- AI-powered college FAQ chatbot
+🛡️ Admin Dashboard
 
-\- Machine Learning using Logistic Regression
+* Secure Admin Login
+* Dashboard Statistics
+* View and Search Registered Students
+* Mark Student Attendance
+* Attendance Management
+* Subject-wise Attendance Analytics
+* Publish, Edit and Delete College Notices
 
-\- TF-IDF text vectorization
+🤖 Machine Learning Chatbot
 
-\- Attendance-related queries
+* Understands common student queries
+* Classifies questions into predefined categories
+* Provides relevant college-related responses
+* Displays prediction confidence
 
-\- Examination information
+🛠️ Technologies Used
 
-\- Fee-related queries
+* Python
+* Streamlit
+* SQLite
+* Pandas
+* Scikit-learn
+* Joblib
+* HTML and CSS
 
-\- Library information
+📂 Project Structure
 
-\- Placement and internship queries
+CampusMate_AI/
+├── app.py
+├── auth.py
+├── train_model.py
+├── college_faq.csv
+├── model.pkl
+├── vectorizer.pkl
+├── requirements.txt
+├── README.md
+└── .streamlit/
+    └── secrets.toml
 
-\- AI prediction confidence score
+⚙️ Installation and Setup
 
-\- Interactive web interface
+1. Clone Repository
 
+git clone YOUR_GITHUB_REPOSITORY_URL
 
+2. Open Project Folder
 
-\## 🛠️ Technologies Used
+cd CampusMate_AI
 
-\- Python
+3. Install Dependencies
 
-\- Streamlit
+pip install -r requirements.txt
 
-\- Pandas
+4. Run Application
 
-\- Scikit-learn
+streamlit run app.py
 
-\- Machine Learning
+🔐 Admin Configuration
 
-\- TF-IDF
+Configure admin credentials using Streamlit Secrets:
 
+[admin]
+username = "your_admin_username"
+password = "your_secure_password"
 
+Never upload real credentials or secrets.toml to GitHub.
 
-\## 📂 Project Files
+🌐 Live Application
 
-\- app.py – Main Streamlit application
+Open CampusMate AI
 
-\- train\_model.py – Machine Learning training code
+🔮 Future Improvements
 
-\- college\_faq.csv – Custom FAQ dataset
+* Generative AI integration
+* Improved chatbot responses
+* Automated attendance notifications
+* Student performance insights
+* Advanced academic assistance
 
-\- model.pkl – Trained ML model
+🎯 Project Objective
 
-\- vectorizer.pkl – Saved text vectorizer
+To provide students with a centralized digital platform for accessing academic information, attendance records, college notices and student support services.
 
-\- requirements.txt – Project dependencies
+👨‍💻 Project Background
 
+Developed as an academic project during an IBM internship learning experience, combining Python, Machine Learning and Web Application Development.
 
+⸻
 
-\## ▶️ How to Run
-
-
-
-1\. Clone the repository.
-
-2\. Install dependencies:
-
-
-
-&#x20;  pip install -r requirements.txt
-
-
-
-3\. Train the model:
-
-
-
-&#x20;  python train\_model.py
-
-
-
-4\. Start the application:
-
-
-
-&#x20;  streamlit run app.py
-
-
-
-\## 🎯 Project Objective
-
-To provide students with quick access to common college-related information through a Machine Learning-powered chatbot.
-
-
-
-\## 👨‍💻 Developed By
-
-CampusMate AI Project – IBM Internship
-
+CampusMate AI – Your Digital College Assistant 🎓
