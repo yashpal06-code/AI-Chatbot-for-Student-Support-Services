@@ -173,24 +173,44 @@ st.markdown(
         font-weight: 750;
     }}
 
-    /* Buttons */
+    /* BUTTON DESIGN - PREMIUM PURPLE */
 
-    div.stButton > button,
-    div.stFormSubmitButton > button {{
-        border-radius: 11px;
-        min-height: 43px;
-        font-weight: 650;
-        transition: all 0.25s ease;
-        border: 1px solid #6655C9;
-    }}
+div[data-testid="stButton"] button,
+div[data-testid="stFormSubmitButton"] button,
+div.stButton > button,
+div.stFormSubmitButton > button {{
+    background: linear-gradient(135deg, #4338CA, #6D28D9) !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    border: 1px solid #8B5CF6 !important;
+    border-radius: 11px !important;
+    min-height: 46px !important;
+    font-weight: 700 !important;
+    transition: all 0.25s ease !important;
+    box-shadow: 0 4px 12px rgba(109,40,217,0.20) !important;
+}}
 
-    div.stButton > button:hover,
-    div.stFormSubmitButton > button:hover {{
-        transform: translateY(-2px);
-        border-color: #A78BFA;
-        box-shadow: 0 5px 15px rgba(139,92,246,0.25);
-    }}
+div[data-testid="stButton"] button p,
+div[data-testid="stFormSubmitButton"] button p {{
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    font-weight: 700 !important;
+}}
 
+div[data-testid="stButton"] button:hover,
+div[data-testid="stFormSubmitButton"] button:hover {{
+    background: linear-gradient(135deg, #5B21B6, #7C3AED) !important;
+    border-color: #C4B5FD !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(139,92,246,0.35) !important;
+}}
+
+div[data-testid="stButton"] button:disabled,
+div[data-testid="stFormSubmitButton"] button:disabled {{
+    opacity: 0.55 !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}}
     /* INPUT VISIBILITY FIX */
 
     div[data-baseweb="input"] {{
