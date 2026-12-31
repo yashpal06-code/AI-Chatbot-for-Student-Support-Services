@@ -323,7 +323,17 @@ div[data-testid="stFormSubmitButton"] button:disabled {{
             font-size: 26px;
         }}
     }}
+   /* Login Error Message Styling */
 
+div[data-testid="stAlert"] {{
+    background-color: #FEE2E2 !important;
+    border: 1px solid #FCA5A5 !important;
+    border-radius: 10px !important;
+}}
+
+div[data-testid="stAlert"] p {{
+    color: #991B1B !important;
+}}
     </style>
     """,
     unsafe_allow_html=True
